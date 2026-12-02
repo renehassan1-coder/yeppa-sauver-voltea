@@ -386,7 +386,7 @@ vercel.json  .vercelignore  package.json  CLAUDE.md  README.md
 
 ### 6.6 Interface, thème et accessibilité
 
-- Charte propre à VOLTEA (couche D), à produire en maquette : univers « salle du conseil / industrie électrique » ; couleurs indicatives : marine `#0E2A47`, vert électrique `#18B37E`, ambre d'alerte `#F2A900`, rouge de perte `#D64545` ; plans A / B / C identifiés par couleur **et** lettre (jamais la couleur seule).
+- Charte propre à VOLTEA (couche D) : **`docs/charte-graphique.md`**, jetons `docs/charte/tokens.json`, mise en œuvre `assets/css/charte.css`. Univers « salle du conseil / industrie électrique » : marine `#0E2A47`, bleu-vert de marque `#0E7F80`, vert électrique `#18B37E` (décoratif), bouton principal `#0B7A55`, étincelle `#F26B21`, ambre d'alerte `#F2A900`, rouge de perte `#C03535` ; polices Montserrat (titres et chiffres), Lora (voix éditoriale), Source Sans 3 (texte), auto-hébergées ; thèmes clair et sombre ; plans A / B / C identifiés par couleur **et** lettre (jamais la couleur seule).
 - **Composants communs** YEPPA réutilisés (`commun/ui/yeppa-ui.css` de StartUp Resto : boutons, cartes, bandeaux de synchro, dialogues, mode sombre).
 - Trois mises en page vérifiées à chaque modification : 1920 × 1080 (sans défilement pour le minuteur projeté), 768 × 1024, 390 × 844 (sans défilement horizontal) ; cibles tactiles ≥ 44 px.
 - HTML sémantique, contraste AA, navigation clavier, `aria-live` pour minuteur et synchro, `lang="fr"`.
@@ -478,7 +478,7 @@ Une **démo jouable** (lots 1, 2, 3, 5 et un minuteur simple) peut être présen
 5. **Évaluation** : note de groupe seule, ou bonus individuel sur la fiche d'expertise ?
 6. **Visibilité inter-groupes** : les fiches des autres groupes deviennent-elles lisibles en séance 2 ?
 7. **Forfait** : activité vendue séparément (« forfait VOLTEA ») ou incluse dans un pack SES avec StartUp Resto ?
-8. **Charte graphique** : maquette à produire (v0.app ou Claude Design) avant le lot 1.
+8. ~~**Charte graphique**~~ — **Décidé le 2 décembre 2026 : `docs/charte-graphique.md`, appliquée à l'accueil.**
 9. **Variantes chiffrées** (V1.1) et **hébreu** (V2) : confirmer qu'ils restent hors V1.
 
 ---

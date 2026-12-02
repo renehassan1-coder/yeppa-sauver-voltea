@@ -1,0 +1,212 @@
+/* Sauver VOLTEA — charte graphique (couche D : thème)
+   Source : design system « Sauver VOLTÉA » (docs/charte-graphique.md, docs/charte/tokens.json).
+   Ce fichier est chargé AVANT les feuilles propres à chaque page (accueil.css, prof.css, eleve.css…).
+   Il définit : polices auto-hébergées, jetons de couleur (thèmes clair et sombre), échelles,
+   et les composants communs préfixés sv-. Aucune valeur de couleur en dur ailleurs : utiliser les jetons. */
+
+/* ---------- Polices (auto-hébergées, sous-ensemble latin + français, licence OFL) ---------- */
+@font-face {
+  font-family: "Montserrat";
+  src: url("/assets/fonts/montserrat-variable.woff") format("woff");
+  font-weight: 600 800; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("/assets/fonts/source-sans-3-variable.woff") format("woff");
+  font-weight: 400 700; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("/assets/fonts/source-sans-3-italic-variable.woff") format("woff");
+  font-weight: 400 600; font-style: italic; font-display: swap;
+}
+@font-face {
+  font-family: "Lora";
+  src: url("/assets/fonts/lora-variable.woff") format("woff");
+  font-weight: 400 700; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Lora";
+  src: url("/assets/fonts/lora-italic-variable.woff") format("woff");
+  font-weight: 400 700; font-style: italic; font-display: swap;
+}
+
+/* ---------- Jetons : thème clair (par défaut) ---------- */
+:root {
+  /* Fonds et texte */
+  --surface: #FFFFFF;          /* fond de page */
+  --surface-alt: #F4F7FA;      /* zones secondaires, lignes paires */
+  --surface-raised: #FFFFFF;   /* cartes, fiches, dialogues */
+  --ink: #0E2A47;              /* texte principal (13,5:1) */
+  --ink-muted: #4A5E75;        /* texte secondaire (6:1) */
+  --line: #D5DEE8;             /* bordures et filets décoratifs, jamais du texte */
+  --control: #6B7F96;          /* bordure des champs de saisie (3:1 minimum) */
+  /* Institution et marque */
+  --marine: #0E2A47;           /* en-têtes de cartes, bouton élève */
+  --on-marine: #FFFFFF;
+  --voltea: #0E7F80;           /* bleu-vert de marque, liens */
+  --voltea-ink: #0B6F70;       /* texte sur voltea-soft */
+  --voltea-soft: #DDF3F2;
+  --electrique: #18B37E;       /* décoratif : filets, barres, présence — pas de texte blanc dessus */
+  --action: #0B7A55;           /* bouton principal (texte blanc 5,3:1) */
+  --action-hover: #096646;
+  --on-action: #FFFFFF;
+  --etincelle: #F26B21;        /* accent, focus */
+  --etincelle-ink: #C2410C;    /* texte orange sur surface */
+  /* États */
+  --alerte: #F2A900;
+  --on-alerte: #0E2A47;
+  --perte: #C03535;
+  --perte-soft: #FBE6E6;
+  --gain: #12804F;
+  /* Plans (toujours avec la lettre) */
+  --plan-a: #1F5FBF; --plan-a-soft: #E3EEFC;
+  --plan-b: #0F7246; --plan-b-soft: #E1F4EA;
+  --plan-c: #6A38B5; --plan-c-soft: #EEE6FA;
+  --on-plan: #FFFFFF;
+  /* Étapes de séance */
+  --etape-1: #1A6E9E; --etape-1-soft: #E3F1FA;
+  --etape-2: #B23A0A; --etape-2-soft: #FDE8DD;
+  --etape-3: #0F7246; --etape-3-soft: #E0F4EB;
+  --etape-4: #B8321A; --etape-4-soft: #FCE3DC;
+  --focus: #F26B21;
+
+  /* Typographie */
+  --font-display: "Montserrat", "Arial", system-ui, sans-serif;
+  --font-serif: "Lora", Georgia, "Times New Roman", serif;
+  --font-sans: "Source Sans 3", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+
+  /* Espacements, arrondis, ombres, tailles */
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+  --space-6: 24px; --space-8: 32px; --space-12: 48px; --space-16: 64px;
+  --radius-sm: 6px; --radius-md: 10px; --radius-lg: 16px; --radius-xl: 24px; --radius-pill: 999px;
+  --shadow-card: 0 2px 8px rgba(14, 42, 71, .08);
+  --shadow-raised: 0 8px 24px rgba(14, 42, 71, .14);
+  --target-min: 44px;
+  --content-max: 1200px;
+
+  color-scheme: light;
+}
+
+/* ---------- Jetons : thème sombre (consoles, sur demande : <html data-theme="sombre">) ---------- */
+:root[data-theme="sombre"] {
+  --surface: #0B1726; --surface-alt: #0F2034; --surface-raised: #13283F;
+  --ink: #EAF1F8; --ink-muted: #A9B8C9; --line: #2A4664; --control: #6A88A8;
+  --marine: #16365A; --on-marine: #FFFFFF;
+  --voltea: #2BC4C0; --voltea-ink: #2BC4C0; --voltea-soft: #0F3638;
+  --electrique: #2BD196; --action: #2BD196; --action-hover: #5EE0B0; --on-action: #062016;
+  --etincelle: #FF8A4C; --etincelle-ink: #FF8A4C;
+  --alerte: #FFC233; --on-alerte: #0B1726;
+  --perte: #FF7A7A; --perte-soft: #3A1618; --gain: #4FD592;
+  --plan-a: #7FB0FF; --plan-a-soft: #14294A;
+  --plan-b: #4FD592; --plan-b-soft: #0F3324;
+  --plan-c: #BC9AF7; --plan-c-soft: #2A1B47;
+  --on-plan: #0B1726;
+  --etape-1: #7CC4EC; --etape-1-soft: #10283A;
+  --etape-2: #FF9B6A; --etape-2-soft: #3A1D10;
+  --etape-3: #4FD592; --etape-3-soft: #0F3324;
+  --etape-4: #FF8A70; --etape-4-soft: #3A1914;
+  --focus: #FF8A4C;
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, .35);
+  --shadow-raised: 0 8px 24px rgba(0, 0, 0, .45);
+  color-scheme: dark;
+}
+
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-family: var(--font-sans); font-size: 16px; line-height: 1.5; color: var(--ink); background: var(--surface); }
+img, svg { max-width: 100%; }
+button, input, select, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: none; box-shadow: 0 0 0 2px var(--surface), 0 0 0 5px var(--focus); }
+.sr {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+.chiffre { font-family: var(--font-display); font-variant-numeric: tabular-nums; }
+
+/* =====================================================================
+   Composants communs (préfixe sv-) — voir docs/charte-graphique.md
+   ===================================================================== */
+
+/* Bouton : un seul principal par écran */
+.sv-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+  min-height: var(--target-min); padding: 0 var(--space-6);
+  border: 1px solid transparent; border-radius: var(--radius-md); cursor: pointer; text-decoration: none;
+  font: 600 17px/1.1 var(--font-sans); background: var(--action); color: var(--on-action);
+}
+.sv-btn:hover { background: var(--action-hover); }
+.sv-btn--eleve { background: var(--marine); color: var(--on-marine); }
+.sv-btn--eleve:hover { background: var(--ink); }
+.sv-btn--secondaire { background: var(--surface-raised); color: var(--ink); border-color: var(--line); }
+.sv-btn--secondaire:hover { background: var(--surface-alt); }
+.sv-btn--large { width: 100%; }
+.sv-btn[disabled], .sv-btn[aria-disabled="true"] { opacity: .45; cursor: not-allowed; }
+.sv-btn[aria-busy="true"] { opacity: .7; cursor: progress; }
+
+/* Carte */
+.sv-carte { background: var(--surface-raised); border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-card); overflow: hidden; }
+.sv-carte__tete { background: var(--marine); color: var(--on-marine); padding: var(--space-3) var(--space-6); font: 700 24px/1.25 var(--font-serif); }
+.sv-carte__corps { padding: var(--space-4) var(--space-6) var(--space-6); }
+
+/* Champ (numérique ou texte) */
+.sv-field { display: flex; flex-direction: column; gap: var(--space-1); }
+.sv-field label { font: 600 13px/16px var(--font-sans); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-muted); }
+.sv-field__box { display: flex; align-items: center; min-height: var(--target-min); border: 1px solid var(--control); border-radius: var(--radius-md); background: var(--surface-raised); }
+.sv-field__box:focus-within { border-color: var(--marine); box-shadow: 0 0 0 2px var(--surface), 0 0 0 5px var(--focus); }
+.sv-field input { flex: 1; min-width: 0; border: 0; background: transparent; padding: 0 var(--space-3); font: 600 16px/24px var(--font-display); font-variant-numeric: tabular-nums; }
+.sv-field input:focus-visible { box-shadow: none; }
+.sv-field input::placeholder { color: var(--ink-muted); font-weight: 400; font-family: var(--font-sans); }
+.sv-field__unite { align-self: stretch; display: flex; align-items: center; padding: 0 var(--space-3); border-left: 1px solid var(--line); font-size: 14px; color: var(--ink-muted); }
+.sv-field__aide { font-size: 13px; line-height: 18px; color: var(--ink-muted); }
+.sv-field--juste .sv-field__box { border-color: var(--gain); }
+.sv-field--juste .sv-field__aide { color: var(--gain); font-weight: 600; }
+.sv-field--revoir .sv-field__box { border-color: var(--perte); background: var(--perte-soft); }
+.sv-field--revoir .sv-field__aide { color: var(--perte); font-weight: 600; }
+
+/* Plan A / B / C */
+.sv-plan { display: flex; align-items: center; min-height: 48px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface-raised); overflow: hidden; }
+.sv-plan__lettre { width: 48px; align-self: stretch; display: grid; place-items: center; font: 700 24px/1 var(--font-serif); color: var(--on-plan); }
+.sv-plan__nom { padding: 0 var(--space-4); font: 700 18px/24px var(--font-serif); color: var(--ink); }
+.sv-plan--a .sv-plan__lettre { background: var(--plan-a); }
+.sv-plan--b .sv-plan__lettre { background: var(--plan-b); }
+.sv-plan--c .sv-plan__lettre { background: var(--plan-c); }
+.sv-plan--choisi.sv-plan--a { background: var(--plan-a-soft); border-color: var(--plan-a); }
+.sv-plan--choisi.sv-plan--b { background: var(--plan-b-soft); border-color: var(--plan-b); }
+.sv-plan--choisi.sv-plan--c { background: var(--plan-c-soft); border-color: var(--plan-c); }
+
+/* Minuteur partagé (normal, < 2 min, dépassement « +m:ss ») */
+.sv-minuteur { display: inline-flex; flex-direction: column; align-items: center; gap: var(--space-1); padding: var(--space-4) var(--space-8); min-width: 170px; border: 2px solid var(--line); border-radius: var(--radius-xl); background: var(--surface-raised); }
+.sv-minuteur__phase { font: 600 13px/16px var(--font-sans); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-muted); }
+.sv-minuteur__temps { font: 800 48px/1 var(--font-display); font-variant-numeric: tabular-nums; color: var(--ink); }
+.sv-minuteur--projection .sv-minuteur__temps { font-size: 160px; }
+.sv-minuteur--alerte { background: var(--alerte); border-color: var(--alerte); }
+.sv-minuteur--alerte .sv-minuteur__phase, .sv-minuteur--alerte .sv-minuteur__temps { color: var(--on-alerte); }
+.sv-minuteur--depasse { background: var(--perte-soft); border-color: var(--perte); }
+.sv-minuteur--depasse .sv-minuteur__temps { color: var(--perte); }
+
+/* Indicateur chiffré */
+.sv-kpi { background: var(--surface-raised); border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-card); padding: var(--space-4) var(--space-6); }
+.sv-kpi__label { font: 600 13px/16px var(--font-sans); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-muted); }
+.sv-kpi__valeur { margin-top: var(--space-1); font: 700 40px/44px var(--font-display); font-variant-numeric: tabular-nums; color: var(--ink); white-space: nowrap; }
+.sv-kpi__detail { font-size: 14px; line-height: 20px; color: var(--ink-muted); }
+.sv-kpi--perte .sv-kpi__valeur { color: var(--perte); }
+.sv-kpi--gain .sv-kpi__valeur { color: var(--gain); }
+
+/* État d'enregistrement */
+.sv-synchro { display: inline-flex; align-items: center; gap: var(--space-2); padding: var(--space-1) var(--space-3); border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--surface-alt); color: var(--ink-muted); font: 600 14px/20px var(--font-sans); }
+.sv-synchro::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.sv-synchro--ok { color: var(--gain); }
+.sv-synchro--hors { color: var(--perte); background: var(--perte-soft); border-color: var(--perte); }
+
+/* Badge (ex. « Votre document ») */
+.sv-badge { display: inline-block; padding: 0 var(--space-2); border-radius: var(--radius-sm); background: var(--voltea-soft); color: var(--voltea-ink); font: 600 12px/20px var(--font-sans); }
+
+/* Titre de section éditorial */
+.sv-section { display: flex; align-items: center; gap: var(--space-3); margin: 0 0 var(--space-3); font: 700 20px/1.3 var(--font-serif); letter-spacing: .04em; text-transform: uppercase; color: var(--ink); }
+.sv-section::before { content: ""; flex: none; width: 8px; height: 24px; border-radius: 2px; background: var(--electrique); }
+.sv-section::after { content: ""; flex: 1; height: 2px; background: var(--electrique); }
+
+/* Mention fictive */
+.sv-fictif { margin: 0; font-size: 13px; line-height: 18px; font-style: italic; color: var(--ink-muted); }

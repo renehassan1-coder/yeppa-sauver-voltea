@@ -14,8 +14,11 @@
 <meta property="og:description" content="Étude de cas immersive de SES. Décider • Calculer • Défendre.">
 <meta property="og:url" content="https://sauvervoltea.yeppa.fr/">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/montserrat-variable.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/fonts/source-sans-3-variable.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="/assets/fonts/lora-variable.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/assets/css/accueil.css?v=1">
+<link rel="stylesheet" href="/assets/css/charte.css?v=3">
+<link rel="stylesheet" href="/assets/css/accueil.css?v=3">
 <script src="/assets/js/config.js?v=1" defer></script>
 <script src="/assets/js/sb.js?v=1" defer></script>
 <script src="/assets/js/accueil.js?v=1" defer></script>
@@ -48,66 +51,17 @@
 
 <main class="accueil">
   <section class="titre" aria-labelledby="titre-principal">
-    <p class="titre__surtitre">Première spécialité SES · étude de cas fictive</p>
-    <h1 id="titre-principal" class="titre__nom">Sauver <span class="titre__marque">VOLTEA</span></h1>
-    <p class="titre__accroche">Vous êtes le comité de direction d’un constructeur automobile en crise.</p>
-    <p class="titre__signature">Décider • Calculer • Défendre</p>
-
-    <div class="note" aria-labelledby="titre-note">
-      <h2 class="note__titre" id="titre-note">Note de la direction générale</h2>
-      <p class="note__texte">Proposez une stratégie économiquement crédible pour 2027, qui tienne compte de l’emploi, de l’environnement et des risques.</p>
-      <ul class="chiffres" aria-label="La situation de VOLTEA en 2026 (données fictives)">
-        <li><strong>520</strong><span>salariés</span></li>
-        <li class="chiffres__perte"><strong>−12 M€</strong><span>de perte en 2026</span></li>
-        <li><strong>25 M€</strong><span>pour investir</span></li>
-      </ul>
-    </div>
+    <p class="titre__surtitre">Gestion d’entreprise • Étude de cas fictive</p>
+    <h1 id="titre-principal" class="titre__nom"><span class="sr">Sauver VOLTÉA</span><span aria-hidden="true">Sauver <span class="titre__marque">VOLT<span class="titre__e">E</span>A</span></span></h1>
+    <p class="titre__accroche">Décider, calculer et défendre une stratégie d’entreprise</p>
   </section>
 
-  <figure class="illustration" aria-hidden="true">
-    <svg viewBox="0 0 520 400" class="illustration__svg">
-      <defs>
-        <linearGradient id="g-ciel" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#E7F6F0"/>
-          <stop offset="1" stop-color="#FFFFFF"/>
-        </linearGradient>
-        <linearGradient id="g-voiture" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0" stop-color="#0E2A47"/>
-          <stop offset="1" stop-color="#1D4A78"/>
-        </linearGradient>
-      </defs>
-      <rect x="10" y="10" width="500" height="330" rx="28" fill="url(#g-ciel)"/>
-      <!-- Courbe des ventes qui baisse, puis flèche de redressement -->
-      <polyline points="40,110 110,96 170,128 230,150 290,176" fill="none" stroke="#D64545" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="290" cy="176" r="9" fill="#D64545"/>
-      <path d="M300 172 C 360 150, 400 110, 440 66" fill="none" stroke="#18B37E" stroke-width="7" stroke-dasharray="14 10" stroke-linecap="round"/>
-      <path d="M424 62 L 448 56 L 444 80 Z" fill="#18B37E"/>
-      <!-- Usine -->
-      <g fill="#C9D6E6">
-        <path d="M54 300 V 228 L 104 252 V 228 L 154 252 V 228 L 204 252 V 300 Z"/>
-        <rect x="70" y="180" width="18" height="54"/>
-      </g>
-      <g fill="#FFFFFF">
-        <rect x="70" y="264" width="20" height="16" rx="3"/>
-        <rect x="114" y="264" width="20" height="16" rx="3"/>
-        <rect x="158" y="264" width="20" height="16" rx="3"/>
-      </g>
-      <path d="M79 172 c -6 -10 8 -14 2 -26 c 12 6 14 18 4 26 Z" fill="#18B37E" opacity=".75"/>
-      <!-- Route -->
-      <rect x="10" y="318" width="500" height="22" fill="#0E2A47" opacity=".08"/>
-      <!-- Voiture électrique -->
-      <g transform="translate(212 222)">
-        <path d="M18 92 C 18 70 34 62 58 58 L 104 30 C 118 22 132 20 150 20 L 206 20 C 226 20 240 28 252 44 L 270 66 C 286 70 296 80 296 96 V 106 H 18 Z" fill="url(#g-voiture)"/>
-        <path d="M112 38 C 122 32 134 30 148 30 L 170 30 V 60 H 82 Z" fill="#BFE9DA"/>
-        <path d="M180 30 L 206 30 C 220 30 230 36 240 48 L 250 60 H 180 Z" fill="#BFE9DA"/>
-        <rect x="18" y="80" width="278" height="8" fill="#18B37E"/>
-        <circle cx="82" cy="108" r="26" fill="#0B1424"/>
-        <circle cx="82" cy="108" r="11" fill="#C9D6E6"/>
-        <circle cx="236" cy="108" r="26" fill="#0B1424"/>
-        <circle cx="236" cy="108" r="11" fill="#C9D6E6"/>
-        <path d="M148 64 L 136 86 H 148 L 142 104 L 162 78 H 150 L 158 64 Z" fill="#F2A900"/>
-      </g>
-    </svg>
+  <figure class="illustration">
+    <picture>
+      <source srcset="/assets/img/accueil-classe.webp" type="image/webp">
+      <img class="illustration__img" src="/assets/img/accueil-classe.jpg" width="988" height="430"
+           alt="Des lycéens travaillent en comité autour d’un ordinateur ; derrière eux, l’usine VOLTÉA et ses voitures électriques ; d’autres élèves présentent une courbe de redressement à la classe.">
+    </picture>
   </figure>
 
   <section class="connexions" id="connexion" aria-label="Connexion">
@@ -126,7 +80,7 @@
         <svg class="champ__icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="15.5" r="1.5" fill="currentColor"/></svg>
         <input id="prof-mdp" name="mot_de_passe" type="password" autocomplete="current-password" placeholder="Mot de passe" required>
         <button class="champ__oeil" type="button" aria-controls="prof-mdp" aria-pressed="false" aria-label="Afficher le mot de passe">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path class="champ__barre" d="M4 3.5 20.5 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
         </button>
       </div>
       <button class="bouton bouton--vert" type="submit">
@@ -152,7 +106,7 @@
         <svg class="champ__icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="15.5" r="1.5" fill="currentColor"/></svg>
         <input id="eleve-mdp" name="mot_de_passe" type="password" autocomplete="current-password" placeholder="Code individuel" required>
         <button class="champ__oeil" type="button" aria-controls="eleve-mdp" aria-pressed="false" aria-label="Afficher le mot de passe">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path class="champ__barre" d="M4 3.5 20.5 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
         </button>
       </div>
       <button class="bouton bouton--marine" type="submit">
@@ -164,37 +118,57 @@
     </form>
   </section>
 
-  <section class="plans" aria-labelledby="titre-plans">
-    <h2 class="titre-section" id="titre-plans">Trois plans pour 2027</h2>
-    <ul class="plans__liste">
-      <li><button type="button" class="plan plan--a" data-plan="A">
-        <span class="plan__lettre" aria-hidden="true">A</span>
-        <span class="plan__nom"><span class="sr">Plan A : </span>Reconquérir le marché</span></button></li>
-      <li><button type="button" class="plan plan--b" data-plan="B">
-        <span class="plan__lettre" aria-hidden="true">B</span>
-        <span class="plan__nom"><span class="sr">Plan B : </span>Gagner en productivité</span></button></li>
-      <li><button type="button" class="plan plan--c" data-plan="C">
-        <span class="plan__lettre" aria-hidden="true">C</span>
-        <span class="plan__nom"><span class="sr">Plan C : </span>Miser sur l’innovation</span></button></li>
-    </ul>
-  </section>
+  <div class="bas">
+    <section class="plans" aria-labelledby="titre-plans">
+      <h2 class="titre-section" id="titre-plans">Trois plans pour 2027</h2>
+      <ul class="plans__liste">
+        <li><button type="button" class="plan plan--a" data-plan="A">
+          <span class="plan__lettre" aria-hidden="true">A</span>
+          <span class="plan__nom"><span class="sr">Plan A : </span>Reconquérir le marché</span></button></li>
+        <li><button type="button" class="plan plan--b" data-plan="B">
+          <span class="plan__lettre" aria-hidden="true">B</span>
+          <span class="plan__nom"><span class="sr">Plan B : </span>Gagner en productivité</span></button></li>
+        <li><button type="button" class="plan plan--c" data-plan="C">
+          <span class="plan__lettre" aria-hidden="true">C</span>
+          <span class="plan__nom"><span class="sr">Plan C : </span>Miser sur l’innovation</span></button></li>
+      </ul>
+    </section>
 
-  <section class="deroule" aria-labelledby="titre-deroule">
-    <h2 class="titre-section" id="titre-deroule">Une séance de 90 minutes</h2>
-    <ol class="deroule__liste">
-      <li class="etape" data-phase="mission"><span class="etape__temps">0–8 min</span><span class="etape__nom">Mission et répartition</span></li>
-      <li class="etape" data-phase="analyse"><span class="etape__temps">8–25 min</span><span class="etape__nom">Analyse individuelle</span></li>
-      <li class="etape" data-phase="synthese"><span class="etape__temps">25–43 min</span><span class="etape__nom">Synthèse interne</span></li>
-      <li class="etape" data-phase="calculs"><span class="etape__temps">43–60 min</span><span class="etape__nom">Calculs et comparaison</span></li>
-      <li class="etape" data-phase="decision"><span class="etape__temps">60–78 min</span><span class="etape__nom">Conseil de direction</span></li>
-      <li class="etape" data-phase="oral"><span class="etape__temps">78–90 min</span><span class="etape__nom">Préparation orale</span></li>
-    </ol>
-    <p class="deroule__suite">Puis, à la séance suivante : <strong>assemblée générale</strong>, soutenance de 5 minutes devant les actionnaires.</p>
-  </section>
+    <section class="seance" aria-labelledby="titre-seance">
+      <h2 class="titre-section" id="titre-seance">Une séance en 4 étapes</h2>
+      <ol class="etapes">
+        <li class="etape etape--1">
+          <span class="etape__num">1.</span>
+          <span class="etape__picto" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m15 15 5 5" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg></span>
+          <span class="etape__titre">Diagnostiquer</span>
+          <span class="etape__texte">Analyser le marché et les difficultés</span>
+        </li>
+        <li class="etape etape--2">
+          <span class="etape__num">2.</span>
+          <span class="etape__picto" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4.5" y="13" width="3.6" height="6.5" rx=".8" fill="currentColor"/><rect x="10.2" y="9" width="3.6" height="10.5" rx=".8" fill="currentColor"/><rect x="15.9" y="5" width="3.6" height="14.5" rx=".8" fill="currentColor"/></svg></span>
+          <span class="etape__titre">Simuler</span>
+          <span class="etape__texte">Calculer et comparer les scénarios</span>
+        </li>
+        <li class="etape etape--3">
+          <span class="etape__num">3.</span>
+          <span class="etape__picto" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="13" r="8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="11" cy="13" r="4.4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="11" cy="13" r="1.4" fill="currentColor"/><path d="M11 13 19 5M16.5 4.5 19 5l.5 2.5M19 5l2-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="etape__titre">Décider</span>
+          <span class="etape__texte">Choisir une stratégie</span>
+        </li>
+        <li class="etape etape--4">
+          <span class="etape__num">4.</span>
+          <span class="etape__picto" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 10v4h3l7 4.5v-13L6.5 10h-3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 14.5 8.3 19h2.4l-1-4M17 9.5c.8.7 1.2 1.6 1.2 2.5s-.4 1.8-1.2 2.5M19.5 7c1.4 1.3 2.1 3 2.1 5s-.7 3.7-2.1 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="etape__titre">Soutenir</span>
+          <span class="etape__texte">Défendre le plan devant les actionnaires</span>
+        </li>
+      </ol>
+      <p class="seance__duree"><span>90 min de travail</span><span class="seance__point" aria-hidden="true">•</span><span>Soutenance de 5 min à la séance suivante</span></p>
+    </section>
+  </div>
 </main>
 
 <footer class="pied">
-  <p class="pied__mentions">© YEPPA — Sauver VOLTEA. Entreprise et données fictives, inventées à des fins pédagogiques : la société VOLTEA n’existe pas.</p>
+  <p class="pied__mentions">© YEPPA — Sauver VOLTÉA. Entreprise et données fictives, inventées à des fins pédagogiques : la société VOLTÉA n’existe pas.</p>
 </footer>
 
 <dialog class="fiche" id="fiche">

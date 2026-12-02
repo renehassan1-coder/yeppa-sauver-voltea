@@ -159,20 +159,20 @@ verifier(new Set(bareme.criteres.map((c) => c.cle)).size === bareme.criteres.len
 verifier(bareme.criteres.every((c) => Number.isInteger(c.points) && c.points > 0), 'barème : points entiers positifs attendus');
 
 // ---------- Page d'accueil : textes repris du dossier maître ----------
-// L'accueil est une page statique : on vérifie qu'elle reste fidèle au dossier (plans, phases, chiffres clés).
+// L'accueil est une page statique (maquette validée) : on vérifie qu'elle reste fidèle au dossier
+// (sous-titre, plans et leurs descriptions, durée de la séance, durée de la soutenance, mention fictive).
 const accueil = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
 const scriptAccueil = fs.readFileSync(path.join(__dirname, '..', 'assets', 'js', 'accueil.js'), 'utf8');
+verifier(accueil.includes(identite.sousTitre), `accueil : le sous-titre doit être « ${identite.sousTitre} »`);
 for (const c of PLANS) {
   verifier(accueil.includes(p.plans[c].nom), `accueil : le nom du plan ${c} (« ${p.plans[c].nom} ») doit figurer sur la page`);
   verifier(scriptAccueil.includes(p.plans[c].description), `accueil : la description du plan ${c} doit être celle du document 5`);
 }
-for (const ph of identite.phases) {
-  verifier(accueil.includes(`data-phase="${ph.cle}"><span class="etape__temps">${ph.debut}–${ph.fin} min</span><span class="etape__nom">${ph.etape}</span>`),
-    `accueil : l’étape « ${ph.etape} » (${ph.debut}–${ph.fin} min) doit figurer dans le déroulé`);
-}
-verifier(accueil.includes(`<strong>${p.effectif2026}</strong>`), 'accueil : l’effectif doit être celui du scénario');
-verifier(accueil.includes(`<strong>${M.format.millions(calcule.diagnostic.resultat2026).replace('−', '−').replace(' ', ' ')}</strong>`), 'accueil : la perte 2026 doit être celle du scénario');
-verifier(accueil.includes(`<strong>${p.enveloppeInvestissement / 1e6} M€</strong>`), 'accueil : l’enveloppe doit être celle du scénario');
+const dureeSeance = identite.phases[identite.phases.length - 1].fin;
+verifier(accueil.includes(`${dureeSeance} min de travail`), `accueil : la durée de travail doit être de ${dureeSeance} min (fin de la dernière phase)`);
+const dureeOral = (identite.format.match(/oral de (\d+) minutes/) || [])[1];
+verifier(!!dureeOral && accueil.includes(`Soutenance de ${dureeOral} min`), `accueil : la soutenance doit durer ${dureeOral} min, comme dans le dossier`);
+verifier(/données fictives/.test(accueil), 'accueil : la mention « données fictives » doit figurer sur la page');
 
 // ---------- Bilan ----------
 if (erreurs.length) {
