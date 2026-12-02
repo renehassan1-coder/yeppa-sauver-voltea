@@ -1,0 +1,339 @@
+{
+  "version": "2026-12-02",
+  "controles": {
+    "diagnostic": {
+      "hausseMarche": {
+        "valeur": 200000,
+        "unite": ""
+      },
+      "croissanceMarche": {
+        "valeur": 14.3,
+        "unite": "%"
+      },
+      "evolutionVentes": {
+        "valeur": -9.1,
+        "unite": "%"
+      },
+      "partDeMarche2025": {
+        "valeur": 1.57,
+        "unite": "%"
+      },
+      "partDeMarche2026": {
+        "valeur": 1.25,
+        "unite": "%"
+      },
+      "ecartPrix2025": {
+        "valeur": 1500,
+        "unite": "€"
+      },
+      "ecartPrix2026": {
+        "valeur": 2500,
+        "unite": "€"
+      },
+      "marge2026": {
+        "valeur": 6000,
+        "unite": "€"
+      },
+      "chiffreAffaires2026": {
+        "valeur": 600,
+        "unite": "M€"
+      },
+      "resultat2026": {
+        "valeur": -12,
+        "unite": "M€"
+      },
+      "resultat2027SansStrategie": {
+        "valeur": -18,
+        "unite": "M€"
+      },
+      "seuil2026": {
+        "valeur": 22000,
+        "unite": ""
+      },
+      "emissions2026": {
+        "valeur": 120000,
+        "unite": "t"
+      }
+    },
+    "plans": {
+      "A": {
+        "marge": {
+          "valeur": 6000,
+          "unite": "€"
+        },
+        "chargesFixes": {
+          "valeur": 138,
+          "unite": "M€"
+        },
+        "resultatFavorable": {
+          "valeur": 12,
+          "unite": "M€"
+        },
+        "resultatPrudent": {
+          "valeur": -18,
+          "unite": "M€"
+        },
+        "ecart": {
+          "valeur": 30,
+          "unite": "M€"
+        },
+        "investissement": {
+          "valeur": 8,
+          "unite": "M€"
+        },
+        "seuil": {
+          "valeur": 23000,
+          "unite": ""
+        },
+        "emploi": {
+          "valeur": 540,
+          "unite": ""
+        },
+        "emissionsFavorable": {
+          "valeur": 145000,
+          "unite": "t"
+        },
+        "emissionsPrudent": {
+          "valeur": 116000,
+          "unite": "t"
+        }
+      },
+      "B": {
+        "marge": {
+          "valeur": 8500,
+          "unite": "€"
+        },
+        "chargesFixes": {
+          "valeur": 141,
+          "unite": "M€"
+        },
+        "resultatFavorable": {
+          "valeur": 29,
+          "unite": "M€"
+        },
+        "resultatPrudent": {
+          "valeur": 3.5,
+          "unite": "M€"
+        },
+        "ecart": {
+          "valeur": 25.5,
+          "unite": "M€"
+        },
+        "investissement": {
+          "valeur": 20,
+          "unite": "M€"
+        },
+        "seuil": {
+          "valeur": 16589,
+          "unite": ""
+        },
+        "emploi": {
+          "valeur": 470,
+          "unite": ""
+        },
+        "emissionsFavorable": {
+          "valeur": 104000,
+          "unite": "t"
+        },
+        "emissionsPrudent": {
+          "valeur": 88400,
+          "unite": "t"
+        }
+      },
+      "C": {
+        "marge": {
+          "valeur": 8000,
+          "unite": "€"
+        },
+        "chargesFixes": {
+          "valeur": 150,
+          "unite": "M€"
+        },
+        "resultatFavorable": {
+          "valeur": 26,
+          "unite": "M€"
+        },
+        "resultatPrudent": {
+          "valeur": -22,
+          "unite": "M€"
+        },
+        "ecart": {
+          "valeur": 48,
+          "unite": "M€"
+        },
+        "investissement": {
+          "valeur": 25,
+          "unite": "M€"
+        },
+        "seuil": {
+          "valeur": 18750,
+          "unite": ""
+        },
+        "emploi": {
+          "valeur": 530,
+          "unite": ""
+        },
+        "emissionsFavorable": {
+          "valeur": 88000,
+          "unite": "t"
+        },
+        "emissionsPrudent": {
+          "valeur": 64000,
+          "unite": "t"
+        }
+      }
+    }
+  },
+  "sections": [
+    {
+      "titre": "Corrigé du document 2",
+      "blocs": [
+        {
+          "type": "liste",
+          "items": [
+            "Le marché augmente de 200 000 unités : (1 600 000 − 1 400 000) / 1 400 000 = +14,3 % environ.",
+            "Les ventes de VOLTEA passent de 22 000 à 20 000 : −9,1 % environ.",
+            "Sa part de marché diminue de 1,57 % en 2025 à 1,25 % en 2026 (−0,32 point).",
+            "L’écart de prix avec les concurrents passe de 1 500 € en 2025 à 2 500 € en 2026. La compétitivité-prix est donc une difficulté plausible, sans exclure d’autres facteurs de compétitivité hors prix."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Corrigé du document 3",
+      "blocs": [
+        {
+          "type": "liste",
+          "items": [
+            "Résultat 2026 = 20 000 × (30 000 − 24 000) − 132 000 000 = −12 000 000 €.",
+            "Résultat 2027 sans changement = 19 000 × 6 000 − 132 000 000 = −18 000 000 €.",
+            "Seuil de rentabilité aux conditions de 2026 = 132 000 000 / 6 000 = 22 000 véhicules."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Corrigé financier du document 5",
+      "blocs": [
+        {
+          "type": "tableau",
+          "entetes": [
+            "Indicateur",
+            "Plan A",
+            "Plan B",
+            "Plan C"
+          ],
+          "lignes": [
+            [
+              "Marge unitaire",
+              "6 000 €",
+              "8 500 €",
+              "8 000 €"
+            ],
+            [
+              "Charges fixes totales",
+              "138 M€",
+              "141 M€",
+              "150 M€"
+            ],
+            [
+              "Résultat favorable",
+              "+12 M€",
+              "+29 M€",
+              "+26 M€"
+            ],
+            [
+              "Résultat prudent",
+              "−18 M€",
+              "+3,5 M€",
+              "−22 M€"
+            ],
+            [
+              "Écart favorable − prudent",
+              "30 M€",
+              "25,5 M€",
+              "48 M€"
+            ],
+            [
+              "Investissement initial",
+              "8 M€",
+              "20 M€",
+              "25 M€"
+            ],
+            [
+              "Seuil de rentabilité (véhicules)",
+              "23 000",
+              "16 589",
+              "18 750"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le plan B est le seul des trois qui reste bénéficiaire dans le scénario prudent. Il présente aussi le résultat le plus élevé dans le scénario favorable. Le classement financier est donc peu ambigu dans les hypothèses retenues."
+        }
+      ]
+    },
+    {
+      "titre": "Corrigé du document 4",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Les calculs sont des résultats conditionnels, dépendants des volumes supposés."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Indicateur",
+            "Plan A",
+            "Plan B",
+            "Plan C"
+          ],
+          "lignes": [
+            [
+              "Emploi en 2027",
+              "540",
+              "470",
+              "530"
+            ],
+            [
+              "Émissions annuelles : scénario favorable",
+              "145 000 t",
+              "104 000 t",
+              "88 000 t"
+            ],
+            [
+              "Émissions annuelles : scénario prudent",
+              "116 000 t",
+              "88 400 t",
+              "64 000 t"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Comparaison de référence : en 2026, 20 000 véhicules × 6 t = 120 000 t CO₂e, en supposant une production égale aux ventes. Le plan A peut réduire les émissions par voiture et augmenter les émissions totales si les ventes sont fortes."
+        }
+      ]
+    },
+    {
+      "titre": "Que vaut une « bonne » décision ?",
+      "blocs": [
+        {
+          "type": "liste",
+          "items": [
+            "Sur les chiffres financiers fournis, le plan B est le choix le plus robuste. Les élèves doivent comprendre pourquoi, sans présenter ces hypothèses comme des certitudes.",
+            "Le plan B prévoit néanmoins 50 suppressions d’emplois. Il faut pouvoir discuter les coûts sociaux et la faisabilité organisationnelle.",
+            "Le plan C a le meilleur résultat environnemental par véhicule et crée 10 emplois, mais demande l’investissement initial le plus élevé et présente un risque important de déficit.",
+            "Le plan A mise sur le volume et crée 20 emplois, mais devient déficitaire si les ventes n’augmentent pas assez."
+          ]
+        },
+        {
+          "type": "encadre",
+          "genre": "important",
+          "texte": "**Point de vigilance** — L’investissement initial n’est pas une charge supplémentaire à soustraire intégralement au résultat 2027. Le modèle simplifié n’inclut pas amortissements, financement, trésorerie ni probabilité des scénarios."
+        }
+      ]
+    }
+  ]
+}

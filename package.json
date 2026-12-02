@@ -1,0 +1,14 @@
+{
+  "name": "yeppa-sauver-voltea",
+  "private": true,
+  "version": "0.2.0",
+  "description": "Sauver VOLTEA — activité YEPPA (étude de cas SES)",
+  "scripts": {
+    "contenu": "node scripts/construire-contenu.js && node scripts/verifier-contenu.js && node scripts/generer-sql-contenu.js",
+    "verifier": "node scripts/verifier-contenu.js",
+    "sql-contenu": "node scripts/generer-sql-contenu.js",
+    "tester-metier": "node scripts/tester-metier.js",
+    "tester": "node scripts/verifier-contenu.js && node scripts/tester-metier.js",
+    "dev": "node scripts/dev-server.js"
+  }
+}

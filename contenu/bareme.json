@@ -1,0 +1,36 @@
+{
+  "criteres": [
+    {
+      "cle": "diagnostic",
+      "critere": "Diagnostic fondé sur les documents",
+      "points": 4
+    },
+    {
+      "cle": "calculs",
+      "critere": "Exactitude et interprétation des calculs",
+      "points": 5
+    },
+    {
+      "cle": "strategie",
+      "critere": "Cohérence de la stratégie et prise en compte des risques",
+      "points": 5
+    },
+    {
+      "cle": "decision",
+      "critere": "Qualité de la décision collective",
+      "points": 3
+    },
+    {
+      "cle": "oral",
+      "critere": "Clarté et maîtrise de l’oral",
+      "points": 3
+    }
+  ],
+  "organisation": [
+    {
+      "type": "paragraphe",
+      "texte": "Organisation de la séance suivante : six soutenances de cinq minutes représentent 30 minutes. Prévoir 10 minutes de synthèse professorale ou de comparaison des stratégies."
+    }
+  ],
+  "total": 20
+}

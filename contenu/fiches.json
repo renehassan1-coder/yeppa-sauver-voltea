@@ -1,0 +1,409 @@
+{
+  "version": "2026-12-02",
+  "fiches": [
+    {
+      "cle": "expertise",
+      "titre": "Fiche individuelle d’expertise",
+      "portee": "individuelle",
+      "phase": "analyse",
+      "intro": "À compléter avant la synthèse collective (17 minutes).",
+      "rappel": "En phase 3, je dispose de 2 minutes pour présenter mes conclusions, puis je réponds aux questions des autres membres.",
+      "sections": [
+        {
+          "titre": "1. Deux informations essentielles du document",
+          "aide": "Donnez des données chiffrées quand elles existent. Expliquez leur intérêt pour la décision du comité.",
+          "champs": [
+            {
+              "cle": "information1",
+              "type": "texte",
+              "libelle": "Information 1"
+            },
+            {
+              "cle": "information2",
+              "type": "texte",
+              "libelle": "Information 2"
+            }
+          ]
+        },
+        {
+          "titre": "2. Le principal risque, problème ou point d’attention",
+          "aide": "",
+          "champs": [
+            {
+              "cle": "risque",
+              "type": "texte",
+              "libelle": "Le principal risque, problème ou point d’attention"
+            }
+          ]
+        },
+        {
+          "titre": "3. Ma recommandation provisoire au comité",
+          "aide": "Il ne s’agit pas encore de la décision finale du groupe : formulez un avis justifié par le document.",
+          "champs": [
+            {
+              "cle": "recommandation",
+              "type": "texte",
+              "libelle": "Ma recommandation provisoire"
+            }
+          ]
+        },
+        {
+          "titre": "4. Le travail de mon document",
+          "aide": "Répondez aux questions de l’encadré « Expert » ou « Travail de l’expert » de votre document.",
+          "champs": [
+            {
+              "cle": "travail",
+              "type": "texte",
+              "libelle": "Mes réponses et mes calculs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cle": "diagnostic",
+      "titre": "Notre diagnostic partagé",
+      "portee": "collective",
+      "phase": "synthese",
+      "intro": "Synthèse des documents 2 à 5. Chaque expert parle ; les autres questionnent et complètent.",
+      "rappel": "",
+      "sections": [
+        {
+          "titre": "Ce que nous retenons",
+          "aide": "",
+          "champs": [
+            {
+              "cle": "retenu1",
+              "type": "texte",
+              "libelle": "1 — Marché / concurrence",
+              "expert": 1
+            },
+            {
+              "cle": "retenu2",
+              "type": "texte",
+              "libelle": "2 — Coûts / résultat",
+              "expert": 2
+            },
+            {
+              "cle": "retenu3",
+              "type": "texte",
+              "libelle": "3 — Emploi / environnement",
+              "expert": 3
+            },
+            {
+              "cle": "retenu4",
+              "type": "texte",
+              "libelle": "4 — Choix stratégiques",
+              "expert": 4
+            }
+          ]
+        },
+        {
+          "titre": "Notre diagnostic en trois phrases",
+          "aide": "",
+          "champs": [
+            {
+              "cle": "difficulte",
+              "type": "texte",
+              "libelle": "La difficulté principale"
+            },
+            {
+              "cle": "causes",
+              "type": "texte",
+              "libelle": "Les causes économiques"
+            },
+            {
+              "cle": "risque",
+              "type": "texte",
+              "libelle": "Le risque à ne pas négliger"
+            }
+          ]
+        },
+        {
+          "titre": "Validation de la synthèse",
+          "aide": "Chaque membre confirme avoir pu corriger et compléter le diagnostic avant la comparaison des stratégies.",
+          "champs": [
+            {
+              "cle": "validation",
+              "type": "validation",
+              "libelle": "Validation par les quatre experts",
+              "options": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cle": "calculs",
+      "titre": "Calculer avant de décider",
+      "portee": "collective",
+      "phase": "calculs",
+      "intro": "Chaque groupe compare obligatoirement les trois plans dans les deux scénarios.",
+      "rappel": "Résultat = ventes × (prix unitaire − coût variable unitaire) − (132 M€ + charges fixes supplémentaires).",
+      "sections": [
+        {
+          "titre": "Tableau à compléter",
+          "aide": "Écrivez les montants en millions d’euros (M€), sauf les prix et coûts unitaires en euros. Dans les tableaux, le résultat comprend les charges fixes mais pas l’investissement initial.",
+          "champs": [
+            {
+              "cle": "tableau",
+              "type": "tableau",
+              "libelle": "Tableau des trois plans",
+              "lignes": [
+                {
+                  "cle": "marge",
+                  "libelle": "Marge par voiture : prix − coût variable",
+                  "unite": "€"
+                },
+                {
+                  "cle": "chargesFixes",
+                  "libelle": "Charges fixes totales annuelles",
+                  "unite": "M€"
+                },
+                {
+                  "cle": "resultatFavorable",
+                  "libelle": "Résultat : scénario favorable",
+                  "unite": "M€"
+                },
+                {
+                  "cle": "resultatPrudent",
+                  "libelle": "Résultat : scénario prudent",
+                  "unite": "M€"
+                },
+                {
+                  "cle": "investissement",
+                  "libelle": "Investissement initial",
+                  "unite": "M€"
+                }
+              ],
+              "colonnes": [
+                "A",
+                "B",
+                "C"
+              ]
+            }
+          ]
+        },
+        {
+          "titre": "Justifiez les calculs pour une stratégie",
+          "aide": "",
+          "champs": [
+            {
+              "cle": "planDetaille",
+              "type": "choix",
+              "libelle": "Plan choisi pour le détail du calcul",
+              "options": [
+                "A",
+                "B",
+                "C"
+              ]
+            },
+            {
+              "cle": "detailFavorable",
+              "type": "texte",
+              "libelle": "Scénario favorable"
+            },
+            {
+              "cle": "detailPrudent",
+              "type": "texte",
+              "libelle": "Scénario prudent"
+            }
+          ]
+        },
+        {
+          "titre": "Comparer les risques",
+          "aide": "",
+          "champs": [
+            {
+              "cle": "q1",
+              "type": "texte",
+              "libelle": "Quel plan reste rentable même dans le scénario prudent ?"
+            },
+            {
+              "cle": "q2",
+              "type": "texte",
+              "libelle": "Quel plan présente l’écart de résultat le plus élevé entre les deux scénarios ? Pourquoi cela peut-il compter pour l’entreprise ?"
+            },
+            {
+              "cle": "q3",
+              "type": "texte",
+              "libelle": "Pourquoi ne suffit-il pas de choisir le plan dont le résultat favorable est le plus élevé ?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cle": "decision",
+      "titre": "Notre décision de comité",
+      "portee": "collective",
+      "phase": "decision",
+      "intro": "Une position argumentée, et non une simple réponse à un QCM.",
+      "rappel": "",
+      "sections": [
+        {
+          "titre": "Stratégie choisie",
+          "aide": "",
+          "champs": [
+            {
+              "cle": "plan",
+              "type": "choix",
+              "libelle": "Stratégie choisie",
+              "options": [
+                "A",
+                "B",
+                "C"
+              ]
+            },
+            {
+              "cle": "priorite",
+              "type": "choix",
+              "libelle": "Notre priorité",
+              "options": [
+                "rentabilite",
+                "emploi",
+                "avenir"
+              ],
+              "libellesOptions": {
+                "rentabilite": "Sécuriser la rentabilité",
+                "emploi": "Préserver l’emploi",
+                "avenir": "Préparer l’avenir environnemental et technologique"
+              }
+            }
+          ]
+        },
+        {
+          "titre": "Argumentaire de décision",
+          "aide": "",
+          "champs": [
+            {
+              "cle": "pourquoi",
+              "type": "texte",
+              "libelle": "Pourquoi ce plan ?"
+            },
+            {
+              "cle": "chiffres",
+              "type": "texte",
+              "libelle": "Les deux chiffres les plus convaincants"
+            },
+            {
+              "cle": "autresPlans",
+              "type": "texte",
+              "libelle": "Pourquoi ne pas retenir les autres plans ?"
+            }
+          ]
+        },
+        {
+          "titre": "Risques assumés et mesures envisagées",
+          "aide": "",
+          "champs": [
+            {
+              "cle": "inconvenient",
+              "type": "texte",
+              "libelle": "Le principal inconvénient de notre choix"
+            },
+            {
+              "cle": "mesure",
+              "type": "texte",
+              "libelle": "Comment pourrions-nous limiter ce risque ?"
+            }
+          ]
+        },
+        {
+          "titre": "Validation par les quatre membres",
+          "aide": "",
+          "champs": [
+            {
+              "cle": "validation",
+              "type": "validation",
+              "libelle": "Validation par les quatre élèves",
+              "options": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ]
+            },
+            {
+              "cle": "dissidence",
+              "type": "texte",
+              "libelle": "Si un membre n’approuve pas le choix, sa position est expliquée ici"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cle": "oral",
+      "titre": "Notre préparation orale",
+      "portee": "collective",
+      "phase": "oral",
+      "intro": "Soutenance de 5 minutes devant l’assemblée générale des actionnaires (les cinq autres groupes).",
+      "rappel": "",
+      "sections": [
+        {
+          "titre": "Notre préparation orale",
+          "aide": "",
+          "champs": [
+            {
+              "cle": "ouverture",
+              "type": "texte",
+              "libelle": "Notre phrase d’ouverture"
+            },
+            {
+              "cle": "objection",
+              "type": "texte",
+              "libelle": "L’objection à laquelle nous devons être prêts"
+            },
+            {
+              "cle": "reponse",
+              "type": "texte",
+              "libelle": "Notre réponse argumentée"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cle": "observation",
+      "titre": "Grille d’observation des actionnaires",
+      "portee": "individuelle",
+      "phase": "assemblee",
+      "intro": "Pendant les autres soutenances, notez si la stratégie annoncée est cohérente avec les données et posez une question précise.",
+      "rappel": "",
+      "sections": [
+        {
+          "titre": "Pour chaque comité",
+          "aide": "",
+          "champs": [
+            {
+              "cle": "plan",
+              "type": "choix",
+              "libelle": "Plan annoncé",
+              "options": [
+                "A",
+                "B",
+                "C"
+              ]
+            },
+            {
+              "cle": "argument",
+              "type": "texte",
+              "libelle": "Argument chiffré retenu"
+            },
+            {
+              "cle": "question",
+              "type": "texte",
+              "libelle": "Question à poser"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

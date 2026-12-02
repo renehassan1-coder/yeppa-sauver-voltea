@@ -1,0 +1,147 @@
+{
+  "nom": "Sauver VOLTEA",
+  "signature": "Décider • Calculer • Défendre",
+  "sousTitre": "Décider, calculer et défendre une stratégie d’entreprise",
+  "accroche": "Vous êtes le comité de direction d’un constructeur automobile en crise.",
+  "mission": "Vous êtes le comité de direction d’un constructeur automobile. Votre objectif est de proposer une stratégie économiquement crédible pour 2027.",
+  "public": "Première spécialité SES",
+  "organisation": "6 groupes de 4 élèves",
+  "format": "1 h 30 de travail, puis un oral de 5 minutes à la séance suivante",
+  "avertissement": "Les informations économiques sont inventées à des fins pédagogiques. La société VOLTEA n’existe pas dans ce scénario.",
+  "version": "2026-12-02",
+  "fictif": true,
+  "contexte": [
+    {
+      "type": "paragraphe",
+      "texte": "**Contexte.** En novembre 2026, VOLTEA, constructeur fictif de véhicules électriques implanté en France, traverse une crise de compétitivité. Les ventes reculent, les concurrents proposent des modèles moins chers et l’entreprise a perdu 12 millions d’euros en 2026."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "**Mandat.** Le conseil d’administration vous demande de choisir une orientation pour 2027. Trois plans sont proposés. Vous devez argumenter le choix, le confronter à des calculs et prendre en compte l’emploi, l’environnement et les risques."
+    }
+  ],
+  "expertises": [
+    {
+      "expert": 1,
+      "expertise": "Marché et concurrence",
+      "document": 2,
+      "courte": "Marché / concurrence"
+    },
+    {
+      "expert": 2,
+      "expertise": "Situation financière",
+      "document": 3,
+      "courte": "Coûts / résultat"
+    },
+    {
+      "expert": 3,
+      "expertise": "Emploi et environnement",
+      "document": 4,
+      "courte": "Emploi / environnement"
+    },
+    {
+      "expert": 4,
+      "expertise": "Comparaison des stratégies",
+      "document": 5,
+      "courte": "Choix stratégiques"
+    }
+  ],
+  "noteExpertises": [
+    {
+      "type": "paragraphe",
+      "texte": "Le document 1 est lu collectivement. Tous les élèves ont accès à tous les documents : la répartition sert à organiser le travail, pas à cloisonner les informations."
+    }
+  ],
+  "phases": [
+    {
+      "cle": "mission",
+      "debut": 0,
+      "fin": 8,
+      "duree": 8,
+      "etape": "Mission et répartition",
+      "production": "Lecture commune et choix des experts"
+    },
+    {
+      "cle": "analyse",
+      "debut": 8,
+      "fin": 25,
+      "duree": 17,
+      "etape": "Analyse individuelle",
+      "production": "Une fiche d’expertise par élève"
+    },
+    {
+      "cle": "synthese",
+      "debut": 25,
+      "fin": 43,
+      "duree": 18,
+      "etape": "Synthèse interne",
+      "production": "Diagnostic validé par les quatre membres"
+    },
+    {
+      "cle": "calculs",
+      "debut": 43,
+      "fin": 60,
+      "duree": 17,
+      "etape": "Calculs et comparaison",
+      "production": "Deux scénarios pour chaque plan"
+    },
+    {
+      "cle": "decision",
+      "debut": 60,
+      "fin": 78,
+      "duree": 18,
+      "etape": "Conseil de direction",
+      "production": "Choix et validation collective"
+    },
+    {
+      "cle": "oral",
+      "debut": 78,
+      "fin": 90,
+      "duree": 12,
+      "etape": "Préparation orale",
+      "production": "Argumentaire et rôles pour la soutenance"
+    }
+  ],
+  "aRendre": [
+    {
+      "type": "encadre",
+      "genre": "important",
+      "texte": "À rendre en fin de séance : 4 fiches d’expertise, 1 diagnostic collectif, 1 tableau de calculs, 1 fiche de décision et le plan de soutenance."
+    }
+  ],
+  "soutenance": {
+    "tranches": [
+      {
+        "minute": 1,
+        "responsable": "Expert 1",
+        "intervention": "Diagnostic : marché, concurrence et problème principal"
+      },
+      {
+        "minute": 2,
+        "responsable": "Expert 2",
+        "intervention": "Choix du plan et calculs qui le justifient"
+      },
+      {
+        "minute": 3,
+        "responsable": "Expert 3",
+        "intervention": "Conséquences sur l’emploi et l’environnement"
+      },
+      {
+        "minute": 4,
+        "responsable": "Expert 4",
+        "intervention": "Risques du plan et perspectives pour VOLTEA"
+      },
+      {
+        "minute": 5,
+        "responsable": "Actionnaires / comité",
+        "intervention": "Une objection et la réponse du groupe"
+      }
+    ],
+    "consigne": [
+      {
+        "type": "paragraphe",
+        "texte": "Les cinq autres groupes jouent les actionnaires et questionnent chaque comité. Pendant les autres soutenances, chacun note si la stratégie annoncée est cohérente avec les données et pose une question précise."
+      }
+    ]
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "version": "2026-12-02",
+  "documents": [
+    {
+      "numero": 1,
+      "titre": "Note de la direction générale",
+      "expert": null,
+      "service": "VOLTEA — Direction générale | Note interne confidentielle | 16 novembre 2026",
+      "chapeau": "Document commun aux quatre élèves du comité.",
+      "blocs": [
+        {
+          "type": "citation",
+          "texte": "Les difficultés financières de VOLTEA menacent notre capacité à investir et à conserver notre position sur le marché automobile. Notre entreprise emploie 520 salariés et possède une usine en France. Malgré nos efforts, nous avons enregistré une perte de 12 millions d’euros en 2026."
+        },
+        {
+          "type": "citation",
+          "texte": "Le conseil d’administration vous demande de proposer une stratégie pour 2027. Trois orientations sont à l’étude : rendre nos véhicules plus accessibles, améliorer notre productivité ou miser sur l’innovation. Une enveloppe exceptionnelle de 25 millions d’euros maximum est disponible pour l’investissement initial."
+        },
+        {
+          "type": "citation",
+          "texte": "Votre plan doit être économiquement crédible, prendre en compte ses conséquences sociales et environnementales et viser un retour à un résultat positif dès 2027. Vous devrez expliquer ses avantages, mais aussi ses risques."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La direction générale de VOLTEA"
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "titre": "Un marché en croissance, mais des ventes en baisse",
+      "expert": 1,
+      "service": "Service des études de marché",
+      "chapeau": "",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Le marché européen des voitures électriques progresse, mais VOLTEA perd des clients au profit de concurrents proposant des véhicules moins chers."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Indicateur",
+            "2025",
+            "2026"
+          ],
+          "lignes": [
+            [
+              "Marché européen (véhicules)",
+              "1 400 000",
+              "1 600 000"
+            ],
+            [
+              "Ventes de VOLTEA",
+              "22 000",
+              "20 000"
+            ],
+            [
+              "Prix moyen d’une VOLTEA",
+              "30 000 €",
+              "30 000 €"
+            ],
+            [
+              "Prix moyen des concurrents directs",
+              "28 500 €",
+              "27 500 €"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une enquête révèle que le prix reste important pour les automobilistes, mais que l’autonomie, la fiabilité et les innovations technologiques influencent également l’achat. Les concurrents investissent dans les batteries et cherchent à réduire leurs coûts de fabrication."
+        },
+        {
+          "type": "encadre",
+          "genre": "consigne",
+          "texte": "**Expert 1** — Identifiez deux causes de la perte de compétitivité de VOLTEA. Expliquez pourquoi les ventes de l’entreprise peuvent baisser alors que le marché progresse."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "titre": "Pourquoi VOLTEA perd-elle de l’argent ?",
+      "expert": 2,
+      "service": "Direction financière",
+      "chapeau": "",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Le service financier présente une version simplifiée du compte de résultat pour 2026. L’entreprise ne vend qu’un modèle de véhicule dans le cadre de cet exercice."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Donnée",
+            "Année 2026"
+          ],
+          "lignes": [
+            [
+              "Véhicules vendus",
+              "20 000"
+            ],
+            [
+              "Prix moyen de vente par véhicule",
+              "30 000 €"
+            ],
+            [
+              "Coût variable par véhicule",
+              "24 000 €"
+            ],
+            [
+              "Charges fixes annuelles",
+              "132 M€"
+            ],
+            [
+              "Chiffre d’affaires",
+              "600 M€"
+            ],
+            [
+              "Résultat annuel",
+              "−12 M€"
+            ]
+          ]
+        },
+        {
+          "type": "intertitre",
+          "texte": "Comprendre les données"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "Les coûts variables changent avec la quantité produite et vendue : composants, batteries, matières premières, etc.",
+            "Les charges fixes ne varient pas avec le nombre de véhicules à court terme : frais administratifs et coûts de structure, notamment.",
+            "Le chiffre d’affaires mesure la valeur des ventes ; le résultat tient compte des coûts."
+          ]
+        },
+        {
+          "type": "encadre",
+          "genre": "formule",
+          "texte": "Résultat = Quantité vendue × (Prix de vente − Coût variable unitaire) − Charges fixes."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Sans stratégie nouvelle, le service financier envisage seulement 19 000 ventes en 2027, avec un prix unitaire, un coût variable unitaire et des charges fixes inchangés."
+        },
+        {
+          "type": "intertitre",
+          "texte": "Travail de l’expert 2"
+        },
+        {
+          "type": "consignes",
+          "items": [
+            "Expliquez à partir des données de 2026 pourquoi VOLTEA a réalisé une perte de 12 M€.",
+            "Calculez le résultat prévu en 2027 sans changement de stratégie.",
+            "Déterminez le nombre minimal de véhicules qu’il faut vendre pour que le résultat ne soit plus négatif, avec les prix et coûts de 2026."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "titre": "Emploi et environnement",
+      "expert": 3,
+      "service": "Direction des ressources humaines et de l’environnement",
+      "chapeau": "",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "L’usine VOLTEA emploie 520 salariés. Les représentants du personnel s’inquiètent des transformations de la production. Parallèlement, l’entreprise s’est engagée à réduire les émissions de gaz à effet de serre associées à la fabrication de ses véhicules."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les services internes ont estimé les effets possibles des trois orientations stratégiques pour 2027."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Indicateur",
+            "Plan A",
+            "Plan B",
+            "Plan C"
+          ],
+          "lignes": [
+            [
+              "Variation de l’emploi",
+              "+20",
+              "−50",
+              "+10"
+            ],
+            [
+              "Émissions de fabrication par voiture",
+              "5,8 t CO₂e",
+              "5,2 t CO₂e",
+              "4,0 t CO₂e"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Actuellement, la fabrication d’un véhicule VOLTEA entraîne en moyenne 6 tonnes de CO₂ équivalent, selon le périmètre simplifié retenu par l’entreprise. Ces chiffres concernent la fabrication, pas les émissions de l’ensemble du cycle de vie."
+        },
+        {
+          "type": "intertitre",
+          "texte": "Une amélioration par véhicule suffit-elle ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La réduction des émissions de fabrication par voiture ne garantit pas que les émissions totales de l’usine diminuent. Pour les calculer, il faut multiplier les émissions par voiture par le nombre de véhicules produits."
+        },
+        {
+          "type": "encadre",
+          "genre": "formule",
+          "texte": "Émissions annuelles de fabrication = Nombre de voitures fabriquées × Émissions de fabrication par voiture."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans cette étude de cas, on suppose que toutes les voitures fabriquées sont vendues dans l’année. Cette hypothèse permet d’utiliser les prévisions de ventes pour estimer les émissions annuelles."
+        },
+        {
+          "type": "intertitre",
+          "texte": "Travail de l’expert 3"
+        },
+        {
+          "type": "consignes",
+          "items": [
+            "Comparez les conséquences des trois stratégies sur l’emploi.",
+            "Comparez les émissions par véhicule. Quelle stratégie obtient le meilleur résultat sur cet indicateur ?",
+            "Expliquez pourquoi il faut aussi regarder le nombre total de véhicules fabriqués.",
+            "Présentez au comité un arbitrage possible entre compétitivité, emploi et environnement."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "titre": "Trois plans possibles pour 2027",
+      "expert": 4,
+      "service": "Direction de la stratégie",
+      "chapeau": "",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Les services de VOLTEA ont élaboré trois plans exclusifs. Chacun suppose un investissement initial et des effets différents sur les ventes et les coûts. Ces estimations sont incertaines."
+        },
+        {
+          "type": "liste",
+          "items": [
+            "**Plan A — Reconquérir le marché.** Baisser les prix, standardiser certains équipements, négocier avec les fournisseurs et augmenter la publicité.",
+            "**Plan B — Gagner en productivité.** Automatiser une partie de l’usine, réorganiser le travail et réduire les coûts de fabrication.",
+            "**Plan C — Miser sur l’innovation.** Améliorer les batteries, réduire les émissions de fabrication et commercialiser un véhicule plus performant, vendu plus cher."
+          ]
+        },
+        {
+          "type": "intertitre",
+          "texte": "Hypothèses comparatives"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Indicateur",
+            "Plan A",
+            "Plan B",
+            "Plan C"
+          ],
+          "lignes": [
+            [
+              "Prix de vente unitaire",
+              "28 000 €",
+              "30 000 €",
+              "33 000 €"
+            ],
+            [
+              "Coût variable unitaire",
+              "22 000 €",
+              "21 500 €",
+              "25 000 €"
+            ],
+            [
+              "Charges fixes supplémentaires / an",
+              "6 M€",
+              "9 M€",
+              "18 M€"
+            ],
+            [
+              "Investissement initial",
+              "8 M€",
+              "20 M€",
+              "25 M€"
+            ],
+            [
+              "Ventes : scénario favorable",
+              "25 000",
+              "20 000",
+              "22 000"
+            ],
+            [
+              "Ventes : scénario prudent",
+              "20 000",
+              "17 000",
+              "16 000"
+            ]
+          ]
+        },
+        {
+          "type": "encadre",
+          "genre": "important",
+          "texte": "Les charges fixes supplémentaires s’ajoutent aux 132 M€ de charges fixes de 2026. Les investissements initiaux sont financés séparément et ne sont pas directement soustraits du résultat annuel dans ce modèle simplifié. On ne calcule ici ni amortissements, ni intérêts, ni impôts."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les scénarios favorable et prudent sont deux hypothèses de volume de ventes. Ils ne constituent ni des garanties ni des probabilités."
+        },
+        {
+          "type": "encadre",
+          "genre": "consigne",
+          "texte": "**Expert 4** — Présentez le mécanisme économique de chaque plan, son investissement et ses risques. Préparez le groupe à comparer les trois résultats financiers."
+        }
+      ]
+    }
+  ]
+}

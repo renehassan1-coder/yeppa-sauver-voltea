@@ -1,0 +1,85 @@
+{
+  "version": "2026-12-02",
+  "unites": {
+    "argent": "euro",
+    "emissions": "kg CO2e"
+  },
+  "parametres": {
+    "effectif2026": 520,
+    "marche2025": 1400000,
+    "marche2026": 1600000,
+    "ventes2025": 22000,
+    "ventes2026": 20000,
+    "prix2025": 30000,
+    "prix2026": 30000,
+    "prixConcurrents2025": 28500,
+    "prixConcurrents2026": 27500,
+    "coutVariable2026": 24000,
+    "chargesFixes2026": 132000000,
+    "ventes2027SansStrategie": 19000,
+    "emissionsParVoiture2026": 6000,
+    "enveloppeInvestissement": 25000000,
+    "plans": {
+      "A": {
+        "nom": "Reconquérir le marché",
+        "description": "Baisser les prix, standardiser certains équipements, négocier avec les fournisseurs et augmenter la publicité.",
+        "prix": 28000,
+        "coutVariable": 22000,
+        "chargesFixesSupp": 6000000,
+        "investissement": 8000000,
+        "ventesFavorable": 25000,
+        "ventesPrudent": 20000,
+        "variationEmploi": 20,
+        "emissionsParVoiture": 5800
+      },
+      "B": {
+        "nom": "Gagner en productivité",
+        "description": "Automatiser une partie de l’usine, réorganiser le travail et réduire les coûts de fabrication.",
+        "prix": 30000,
+        "coutVariable": 21500,
+        "chargesFixesSupp": 9000000,
+        "investissement": 20000000,
+        "ventesFavorable": 20000,
+        "ventesPrudent": 17000,
+        "variationEmploi": -50,
+        "emissionsParVoiture": 5200
+      },
+      "C": {
+        "nom": "Miser sur l’innovation",
+        "description": "Améliorer les batteries, réduire les émissions de fabrication et commercialiser un véhicule plus performant, vendu plus cher.",
+        "prix": 33000,
+        "coutVariable": 25000,
+        "chargesFixesSupp": 18000000,
+        "investissement": 25000000,
+        "ventesFavorable": 22000,
+        "ventesPrudent": 16000,
+        "variationEmploi": 10,
+        "emissionsParVoiture": 4000
+      }
+    }
+  },
+  "libelles": {
+    "effectif2026": "Salariés de l’usine en 2026",
+    "marche2025": "Marché européen 2025 (véhicules)",
+    "marche2026": "Marché européen 2026 (véhicules)",
+    "ventes2025": "Ventes de VOLTEA en 2025",
+    "ventes2026": "Ventes de VOLTEA en 2026",
+    "prix2025": "Prix moyen d’une VOLTEA en 2025",
+    "prix2026": "Prix moyen d’une VOLTEA en 2026",
+    "prixConcurrents2025": "Prix moyen des concurrents directs en 2025",
+    "prixConcurrents2026": "Prix moyen des concurrents directs en 2026",
+    "coutVariable2026": "Coût variable par véhicule en 2026",
+    "chargesFixes2026": "Charges fixes annuelles de 2026",
+    "ventes2027SansStrategie": "Ventes prévues en 2027 sans stratégie nouvelle",
+    "emissionsParVoiture2026": "Émissions de fabrication par voiture en 2026 (CO₂e)",
+    "enveloppeInvestissement": "Enveloppe maximale pour l’investissement initial",
+    "plans.prix": "Prix de vente unitaire",
+    "plans.coutVariable": "Coût variable unitaire",
+    "plans.chargesFixesSupp": "Charges fixes supplémentaires par an",
+    "plans.investissement": "Investissement initial",
+    "plans.ventesFavorable": "Ventes : scénario favorable",
+    "plans.ventesPrudent": "Ventes : scénario prudent",
+    "plans.variationEmploi": "Variation de l’emploi",
+    "plans.emissionsParVoiture": "Émissions de fabrication par voiture (CO₂e)"
+  }
+}
